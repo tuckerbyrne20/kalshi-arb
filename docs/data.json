@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-07 15:48 UTC",
-  "generated_ts": "2026-12-07T15:48:25.932454+00:00",
+  "generated_at": "2026-12-08 04:41 UTC",
+  "generated_ts": "2026-12-08T04:41:12.156510+00:00",
   "kpis": {
-    "kalshi": 88,
+    "kalshi": 87,
     "poly": 215,
     "matches": 3,
     "executable": 0
@@ -51,6 +51,40 @@
       "k_time": "2027-02-22T15:00:00Z",
       "p_time": "2026-11-03T17:05:02Z",
       "same_game_date": false,
+      "k_ref": "KXNFLMVPSPECIALS-27CONF",
+      "p_ref": "pro-football-2027-champion-winning-conference",
+      "legs": {
+        "AFC": {
+          "buy_on": "kalshi",
+          "price": 0.47,
+          "k": 0.47,
+          "p": 0.5,
+          "k_team": "AFC",
+          "p_team": "AFC"
+        },
+        "NFC": {
+          "buy_on": "poly",
+          "price": 0.5,
+          "k": 0.7,
+          "p": 0.5,
+          "k_team": "NFC",
+          "p_team": "NFC"
+        }
+      },
+      "gross_cost": 0.97,
+      "gross_edge": 0.03,
+      "net_cost": 1.005,
+      "net_edge": -0.005
+    },
+    {
+      "teams": [
+        "AFC",
+        "NFC"
+      ],
+      "league": "sports",
+      "k_time": "2027-02-22T15:00:00Z",
+      "p_time": "2026-11-03T17:05:02Z",
+      "same_game_date": false,
       "k_ref": "KXNFLDPOYSPECIALS-27CONF",
       "p_ref": "pro-football-2027-champion-winning-conference",
       "legs": {
@@ -64,51 +98,17 @@
         },
         "NFC": {
           "buy_on": "kalshi",
-          "price": 0.44,
-          "k": 0.44,
+          "price": 0.47,
+          "k": 0.47,
           "p": 0.5,
           "k_team": "NFC",
           "p_team": "NFC"
         }
       },
-      "gross_cost": 0.94,
-      "gross_edge": 0.06,
-      "net_cost": 0.975,
-      "net_edge": 0.025
-    },
-    {
-      "teams": [
-        "AFC",
-        "NFC"
-      ],
-      "league": "sports",
-      "k_time": "2027-02-22T15:00:00Z",
-      "p_time": "2026-11-03T17:05:02Z",
-      "same_game_date": false,
-      "k_ref": "KXNFLMVPSPECIALS-27CONF",
-      "p_ref": "pro-football-2027-champion-winning-conference",
-      "legs": {
-        "AFC": {
-          "buy_on": "poly",
-          "price": 0.5,
-          "k": 0.69,
-          "p": 0.5,
-          "k_team": "AFC",
-          "p_team": "AFC"
-        },
-        "NFC": {
-          "buy_on": "poly",
-          "price": 0.5,
-          "k": 0.61,
-          "p": 0.5,
-          "k_team": "NFC",
-          "p_team": "NFC"
-        }
-      },
-      "gross_cost": 1.0,
-      "gross_edge": 0.0,
-      "net_cost": 1.03,
-      "net_edge": -0.03
+      "gross_cost": 0.97,
+      "gross_edge": 0.03,
+      "net_cost": 1.005,
+      "net_edge": -0.005
     }
   ],
   "executable": [],
@@ -117,12 +117,25 @@
   ],
   "raw_kalshi": [
     {
+      "game_time": "2028-01-07T15:00:00Z",
+      "league": "sports",
+      "ref": "KXWNBADPOY-27",
+      "sides": {
+        "A'ja Wilson": {
+          "buy": 0.93
+        },
+        "Gabby Williams": {
+          "buy": 0.84
+        }
+      }
+    },
+    {
       "game_time": "2027-07-03T14:00:00Z",
       "league": "sports",
       "ref": "KXNBAH2HWINS-27UTAWAS",
       "sides": {
         "Utah": {
-          "buy": 0.48
+          "buy": 0.49
         },
         "Washington": {
           "buy": 0.59
@@ -135,10 +148,10 @@
       "ref": "KXNBAH2HWINS-27SASOKC",
       "sides": {
         "San Antonio": {
-          "buy": 0.96
+          "buy": 0.97
         },
         "Oklahoma City": {
-          "buy": 0.12
+          "buy": 0.1
         }
       }
     },
@@ -148,7 +161,7 @@
       "ref": "KXNBAH2HWINS-27PHISAS",
       "sides": {
         "Philadelphia": {
-          "buy": 0.22
+          "buy": 0.26
         },
         "San Antonio": {
           "buy": 0.82
@@ -164,7 +177,7 @@
           "buy": 0.74
         },
         "New York": {
-          "buy": 0.31
+          "buy": 0.34
         }
       }
     },
@@ -174,7 +187,7 @@
       "ref": "KXNBAH2HWINS-27NYKSAS",
       "sides": {
         "New York": {
-          "buy": 0.12
+          "buy": 0.14
         },
         "San Antonio": {
           "buy": 0.94
@@ -187,7 +200,7 @@
       "ref": "KXNBAH2HWINS-27NYKOKC",
       "sides": {
         "New York": {
-          "buy": 0.58
+          "buy": 0.59
         },
         "Oklahoma City": {
           "buy": 0.5
@@ -200,10 +213,10 @@
       "ref": "KXNBAH2HWINS-27NYKBOS",
       "sides": {
         "New York": {
-          "buy": 0.35
+          "buy": 0.37
         },
         "Boston": {
-          "buy": 0.71
+          "buy": 0.72
         }
       }
     },
@@ -213,7 +226,7 @@
       "ref": "KXNBAH2HWINS-27MINDEN",
       "sides": {
         "Minnesota": {
-          "buy": 0.82
+          "buy": 0.83
         },
         "Denver": {
           "buy": 0.26
@@ -226,10 +239,10 @@
       "ref": "KXNBAH2HWINS-27MIABOS",
       "sides": {
         "Miami": {
-          "buy": 0.4
+          "buy": 0.38
         },
         "Boston": {
-          "buy": 0.68
+          "buy": 0.71
         }
       }
     },
@@ -239,10 +252,10 @@
       "ref": "KXNBAH2HWINS-27LALMIA",
       "sides": {
         "Los Angeles L": {
-          "buy": 0.68
+          "buy": 0.71
         },
         "Miami": {
-          "buy": 0.4
+          "buy": 0.38
         }
       }
     },
@@ -252,7 +265,7 @@
       "ref": "KXNBAH2HWINS-27HOUDEN",
       "sides": {
         "Houston": {
-          "buy": 0.89
+          "buy": 0.9
         },
         "Denver": {
           "buy": 0.19
@@ -265,10 +278,10 @@
       "ref": "KXNBAH2HWINS-27GSWLAL",
       "sides": {
         "Golden State": {
-          "buy": 0.15
+          "buy": 0.16
         },
         "Los Angeles L": {
-          "buy": 0.92
+          "buy": 0.93
         }
       }
     },
@@ -278,10 +291,10 @@
       "ref": "KXNBAH2HWINS-27DALCHA",
       "sides": {
         "Dallas": {
-          "buy": 0.92
+          "buy": 0.93
         },
         "Charlotte": {
-          "buy": 0.15
+          "buy": 0.16
         }
       }
     },
@@ -291,7 +304,7 @@
       "ref": "KXNBAH2HWINS-27CLEDET",
       "sides": {
         "Cleveland": {
-          "buy": 0.22
+          "buy": 0.24
         },
         "Detroit": {
           "buy": 0.85
@@ -307,7 +320,7 @@
           "buy": 0.51
         },
         "Philadelphia": {
-          "buy": 0.52
+          "buy": 0.57
         }
       }
     },
@@ -317,10 +330,10 @@
       "ref": "KXNBACONF-27",
       "sides": {
         "Eastern Conference": {
-          "buy": 0.43
+          "buy": 0.44
         },
         "Western Conference": {
-          "buy": 0.64
+          "buy": 0.62
         }
       }
     },
@@ -346,7 +359,7 @@
           "buy": 0.96
         },
         "Manchester United finishes higher than Manchester City": {
-          "buy": 0.95
+          "buy": 0.96
         }
       }
     },
@@ -395,10 +408,10 @@
       "ref": "KXEPLH2HFINISH-EPL27CFCTOT",
       "sides": {
         "Chelsea finishes higher than Tottenham": {
-          "buy": 0.76
+          "buy": 0.72
         },
         "Tottenham finishes higher than Chelsea": {
-          "buy": 0.98
+          "buy": 0.48
         }
       }
     },
@@ -416,14 +429,40 @@
       }
     },
     {
-      "game_time": "2027-04-26T14:00:00Z",
+      "game_time": "2027-05-07T14:00:00Z",
       "league": "sports",
-      "ref": "KXNCAAWBAPRANK-27W7R1",
+      "ref": "KXNCAAWBSTATLEADER-27RPG",
       "sides": {
-        "UConn": {
-          "buy": 0.29
+        "Jessica Dimaro": {
+          "buy": 0.99
         },
-        "Michigan": {
+        "Maggie Mendelson": {
+          "buy": 0.99
+        }
+      }
+    },
+    {
+      "game_time": "2027-05-07T14:00:00Z",
+      "league": "sports",
+      "ref": "KXNCAAWBAWARD-27MCCLAIN",
+      "sides": {
+        "Chloe Kitts": {
+          "buy": 0.99
+        },
+        "ZaKiyah Johnson": {
+          "buy": 0.99
+        }
+      }
+    },
+    {
+      "game_time": "2027-05-07T14:00:00Z",
+      "league": "sports",
+      "ref": "KXNCAAWBAWARD-27LESLIE",
+      "sides": {
+        "Jessica Dimaro": {
+          "buy": 0.99
+        },
+        "Amiya Joyner": {
           "buy": 0.99
         }
       }
@@ -434,23 +473,10 @@
       "ref": "KXNFLSTAGEOFELIM-27WAS",
       "sides": {
         "Regular Season": {
-          "buy": 0.91
+          "buy": 0.9
         },
         "Wildcard Round": {
-          "buy": 0.11
-        }
-      }
-    },
-    {
-      "game_time": "2027-03-07T15:00:00Z",
-      "league": "sports",
-      "ref": "KXNFLSTAGEOFELIM-27TEN",
-      "sides": {
-        "Regular Season": {
-          "buy": 0.02
-        },
-        "Wildcard Round": {
-          "buy": 0.05
+          "buy": 0.13
         }
       }
     },
@@ -460,10 +486,10 @@
       "ref": "KXNFLSTAGEOFELIM-27TB",
       "sides": {
         "Regular Season": {
-          "buy": 0.9
+          "buy": 0.91
         },
         "Wildcard Round": {
-          "buy": 0.09
+          "buy": 0.12
         }
       }
     },
@@ -473,7 +499,7 @@
       "ref": "KXNFLSTAGEOFELIM-27SF",
       "sides": {
         "Regular Season": {
-          "buy": 0.02
+          "buy": 0.01
         },
         "Wildcard Round": {
           "buy": 0.1
@@ -486,10 +512,10 @@
       "ref": "KXNFLSTAGEOFELIM-27SEA",
       "sides": {
         "Regular Season": {
-          "buy": 0.6
+          "buy": 0.55
         },
         "Wildcard Round": {
-          "buy": 0.24
+          "buy": 0.27
         }
       }
     },
@@ -499,7 +525,7 @@
       "ref": "KXNFLSTAGEOFELIM-27PIT",
       "sides": {
         "Regular Season": {
-          "buy": 0.22
+          "buy": 0.21
         },
         "Wildcard Round": {
           "buy": 0.56
@@ -515,7 +541,7 @@
           "buy": 0.98
         },
         "Wildcard Round": {
-          "buy": 0.03
+          "buy": 0.05
         }
       }
     },
@@ -541,7 +567,7 @@
           "buy": 0.21
         },
         "Wildcard Round": {
-          "buy": 0.53
+          "buy": 0.55
         }
       }
     },
@@ -564,10 +590,10 @@
       "ref": "KXNFLSTAGEOFELIM-27NE",
       "sides": {
         "Regular Season": {
-          "buy": 0.42
+          "buy": 0.45
         },
         "Wildcard Round": {
-          "buy": 0.47
+          "buy": 0.46
         }
       }
     },
@@ -580,20 +606,7 @@
           "buy": 0.04
         },
         "Wildcard Round": {
-          "buy": 0.46
-        }
-      }
-    },
-    {
-      "game_time": "2027-03-07T15:00:00Z",
-      "league": "sports",
-      "ref": "KXNFLSTAGEOFELIM-27MIA",
-      "sides": {
-        "Regular Season": {
-          "buy": 0.04
-        },
-        "Wildcard Round": {
-          "buy": 0.04
+          "buy": 0.48
         }
       }
     },
@@ -603,10 +616,10 @@
       "ref": "KXNFLSTAGEOFELIM-27LV",
       "sides": {
         "Regular Season": {
-          "buy": 0.94
+          "buy": 0.92
         },
         "Wildcard Round": {
-          "buy": 0.08
+          "buy": 0.09
         }
       }
     },
@@ -616,23 +629,10 @@
       "ref": "KXNFLSTAGEOFELIM-27LAR",
       "sides": {
         "Regular Season": {
-          "buy": 0.62
+          "buy": 0.63
         },
         "Wildcard Round": {
-          "buy": 0.21
-        }
-      }
-    },
-    {
-      "game_time": "2027-03-07T15:00:00Z",
-      "league": "sports",
-      "ref": "KXNFLSTAGEOFELIM-27LAC",
-      "sides": {
-        "Regular Season": {
-          "buy": 0.02
-        },
-        "Wildcard Round": {
-          "buy": 0.03
+          "buy": 0.2
         }
       }
     },
@@ -645,7 +645,7 @@
           "buy": 0.05
         },
         "Wildcard Round": {
-          "buy": 0.36
+          "buy": 0.37
         }
       }
     },
@@ -658,7 +658,7 @@
           "buy": 0.06
         },
         "Wildcard Round": {
-          "buy": 0.38
+          "buy": 0.39
         }
       }
     },
@@ -671,7 +671,7 @@
           "buy": 0.99
         },
         "Wildcard Round": {
-          "buy": 0.03
+          "buy": 0.01
         }
       }
     },
@@ -681,7 +681,7 @@
       "ref": "KXNFLSTAGEOFELIM-27HOU",
       "sides": {
         "Regular Season": {
-          "buy": 0.93
+          "buy": 0.94
         },
         "Wildcard Round": {
           "buy": 0.1
@@ -707,10 +707,10 @@
       "ref": "KXNFLSTAGEOFELIM-27DET",
       "sides": {
         "Regular Season": {
-          "buy": 0.14
+          "buy": 0.16
         },
         "Wildcard Round": {
-          "buy": 0.45
+          "buy": 0.46
         }
       }
     },
@@ -720,10 +720,10 @@
       "ref": "KXNFLSTAGEOFELIM-27DEN",
       "sides": {
         "Regular Season": {
-          "buy": 0.06
+          "buy": 0.07
         },
         "Wildcard Round": {
-          "buy": 0.43
+          "buy": 0.45
         }
       }
     },
@@ -733,10 +733,10 @@
       "ref": "KXNFLSTAGEOFELIM-27DAL",
       "sides": {
         "Regular Season": {
-          "buy": 0.95
+          "buy": 0.98
         },
         "Wildcard Round": {
-          "buy": 0.06
+          "buy": 0.01
         }
       }
     },
@@ -746,10 +746,10 @@
       "ref": "KXNFLSTAGEOFELIM-27CLE",
       "sides": {
         "Regular Season": {
-          "buy": 0.52
+          "buy": 0.51
         },
         "Wildcard Round": {
-          "buy": 0.38
+          "buy": 0.4
         }
       }
     },
@@ -762,7 +762,7 @@
           "buy": 0.05
         },
         "Wildcard Round": {
-          "buy": 0.4
+          "buy": 0.41
         }
       }
     },
@@ -785,10 +785,10 @@
       "ref": "KXNFLSTAGEOFELIM-27CAR",
       "sides": {
         "Regular Season": {
-          "buy": 0.19
+          "buy": 0.2
         },
         "Wildcard Round": {
-          "buy": 0.56
+          "buy": 0.57
         }
       }
     },
@@ -801,7 +801,7 @@
           "buy": 0.05
         },
         "Wildcard Round": {
-          "buy": 0.15
+          "buy": 0.16
         }
       }
     },
@@ -814,7 +814,7 @@
           "buy": 0.98
         },
         "Wildcard Round": {
-          "buy": 0.05
+          "buy": 0.03
         }
       }
     },
@@ -824,7 +824,7 @@
       "ref": "KXNFLSTAGEOFELIM-27ATL",
       "sides": {
         "Regular Season": {
-          "buy": 0.98
+          "buy": 0.99
         },
         "Wildcard Round": {
           "buy": 0.06
@@ -863,10 +863,10 @@
       "ref": "KXNFLMVPSPECIALS-27CONF",
       "sides": {
         "AFC": {
-          "buy": 0.69
+          "buy": 0.47
         },
         "NFC": {
-          "buy": 0.61
+          "buy": 0.7
         }
       }
     },
@@ -879,20 +879,7 @@
           "buy": 0.7
         },
         "NFC": {
-          "buy": 0.44
-        }
-      }
-    },
-    {
-      "game_time": "2027-02-14T15:00:00Z",
-      "league": "sports",
-      "ref": "KXNCAAFAPANY-27T3",
-      "sides": {
-        "Alabama": {
-          "buy": 0.95
-        },
-        "Indiana": {
-          "buy": 0.94
+          "buy": 0.47
         }
       }
     },
@@ -902,10 +889,10 @@
       "ref": "KXNCAAFBOWLCONFH2H-27SECBIGTEN",
       "sides": {
         "SEC": {
-          "buy": 0.84
+          "buy": 0.75
         },
         "Big Ten": {
-          "buy": 0.74
+          "buy": 0.63
         }
       }
     },
@@ -928,10 +915,10 @@
       "ref": "KXNFLH2HWINS-27SEALAR",
       "sides": {
         "Seattle": {
-          "buy": 0.59
+          "buy": 0.63
         },
         "Los Angeles R": {
-          "buy": 0.49
+          "buy": 0.45
         }
       }
     },
@@ -944,7 +931,7 @@
           "buy": 0.26
         },
         "Las Vegas": {
-          "buy": 0.78
+          "buy": 0.83
         }
       }
     },
@@ -970,7 +957,7 @@
           "buy": 0.99
         },
         "Dallas": {
-          "buy": 0.06
+          "buy": 0.05
         }
       }
     },
@@ -993,7 +980,7 @@
       "ref": "KXNFLH2HWINS-27GBDET",
       "sides": {
         "Green Bay": {
-          "buy": 0.17
+          "buy": 0.18
         },
         "Detroit": {
           "buy": 0.85
@@ -1009,7 +996,7 @@
           "buy": 0.85
         },
         "Cincinnati": {
-          "buy": 0.15
+          "buy": 0.16
         }
       }
     },
@@ -1071,7 +1058,7 @@
       "ref": "KXNFLFFH2HSEASON-27PMAHMSTA",
       "sides": {
         "Patrick Mahomes": {
-          "buy": 0.98
+          "buy": 0.3
         },
         "Matthew Stafford": {
           "buy": 0.99
@@ -1084,7 +1071,7 @@
       "ref": "KXNFLFFH2HSEASON-27JWADDSMI",
       "sides": {
         "Jaylen Waddle": {
-          "buy": 0.99
+          "buy": 0.09
         },
         "DeVonta Smith": {
           "buy": 0.98
@@ -1110,10 +1097,10 @@
       "ref": "KXNFLFFH2HSEASON-27JGIBBROB",
       "sides": {
         "Jahmyr Gibbs": {
-          "buy": 0.85
+          "buy": 0.88
         },
         "Bijan Robinson": {
-          "buy": 0.15
+          "buy": 0.23
         }
       }
     },
@@ -1123,23 +1110,10 @@
       "ref": "KXNFLFFH2HSEASON-27JCHAJJEF",
       "sides": {
         "Ja'Marr Chase": {
-          "buy": 0.99
+          "buy": 0.94
         },
         "Justin Jefferson": {
-          "buy": 0.98
-        }
-      }
-    },
-    {
-      "game_time": "2027-01-20T15:00:00Z",
-      "league": "sports",
-      "ref": "KXNFLFFH2HSEASON-27JALLLJAC",
-      "sides": {
-        "Josh Allen": {
-          "buy": 0.72
-        },
-        "Lamar Jackson": {
-          "buy": 0.99
+          "buy": 0.13
         }
       }
     },
@@ -1149,10 +1123,10 @@
       "ref": "KXNFLFFH2HSEASON-27GWILMNAB",
       "sides": {
         "Garrett Wilson": {
-          "buy": 0.98
+          "buy": 0.29
         },
         "Malik Nabers": {
-          "buy": 0.99
+          "buy": 0.78
         }
       }
     },
@@ -1162,10 +1136,10 @@
       "ref": "KXNFLFFH2HSEASON-27DMOOLBUR",
       "sides": {
         "DJ Moore": {
-          "buy": 0.99
+          "buy": 0.11
         },
         "Luther Burden III": {
-          "buy": 0.96
+          "buy": 0.95
         }
       }
     },
@@ -1175,7 +1149,7 @@
       "ref": "KXNFLFFH2HSEASON-27DMAYCWIL",
       "sides": {
         "Drake Maye": {
-          "buy": 0.27
+          "buy": 0.25
         },
         "Caleb Williams": {
           "buy": 0.22
@@ -1204,7 +1178,7 @@
           "buy": 0.98
         },
         "Jonathan Taylor": {
-          "buy": 0.72
+          "buy": 0.73
         }
       }
     },
@@ -1214,10 +1188,10 @@
       "ref": "KXNFLFFH2HSEASON-27BBOWTMCR",
       "sides": {
         "Brock Bowers": {
-          "buy": 0.4
+          "buy": 0.39
         },
         "Trey McBride": {
-          "buy": 0.87
+          "buy": 0.95
         }
       }
     },
@@ -1227,10 +1201,10 @@
       "ref": "KXNCAAFGAME-27JAN02ISULSU",
       "sides": {
         "LSU": {
-          "buy": 0.7
+          "buy": 0.71
         },
         "Iowa St.": {
-          "buy": 0.32
+          "buy": 0.31
         }
       }
     },
@@ -1240,10 +1214,10 @@
       "ref": "KXNCAAFGAME-27JAN02OHIONDSU",
       "sides": {
         "North Dakota St.": {
-          "buy": 0.8
+          "buy": 0.81
         },
         "Ohio": {
-          "buy": 0.22
+          "buy": 0.21
         }
       }
     },
@@ -1256,7 +1230,7 @@
           "buy": 0.56
         },
         "Memphis": {
-          "buy": 0.48
+          "buy": 0.45
         }
       }
     },
@@ -1269,7 +1243,20 @@
           "buy": 0.33
         },
         "Oklahoma": {
-          "buy": 0.69
+          "buy": 0.67
+        }
+      }
+    },
+    {
+      "game_time": "2027-01-16T03:00:00Z",
+      "league": "sports",
+      "ref": "KXLIGAMX-27APER",
+      "sides": {
+        "Guadalajara": {
+          "buy": 0.53
+        },
+        "Cruz Azul": {
+          "buy": 0.48
         }
       }
     },
